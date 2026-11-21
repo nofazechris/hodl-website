@@ -1,5 +1,5 @@
 /* Nav — markup only. Behaviour is attached by the engine through data-k / data-* hooks. */
-import { GAME_URL } from '@/data/links';
+import { BUY_URL, GAME_URL } from '@/data/links';
 
 export default function Nav() {
   return (
@@ -29,7 +29,7 @@ export default function Nav() {
             <span className="show-sm">Game</span>
             ↓
           </a>
-          <a href="https://clashpad.fun/coin.html?c=hodl" target="_blank" rel="noopener" className="chip chip-or hide-sm" data-burst="">BUY HODL</a>
+          <a href={BUY_URL} target="_blank" rel="noopener" className="chip chip-or hide-sm" data-burst="">BUY HODL</a>
           <button data-k="menubtn" className="chip menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="hodl-menu">
             <span className="burger">
               <i />

@@ -6,4 +6,7 @@ export const TIKTOK_URL = 'https://www.tiktok.com/@hodl582';
 export const DISCORD_URL = 'https://discord.gg/twsEn6Wpr6';
 
 /** PLACEHOLDER — falls back to the project page until the deep link to the Auto-reinvest panel is known. */
+/** Where to buy HODL (Memewar Zone). */
+export const BUY_URL = 'https://app.memewar.zone/token/6roVXGp6izrreewkZNbuAd5yZrzwLfX4Zmyh1U5nLeEp';
+
 export const REINVEST_URL = 'https://clashpad.fun/coin.html?c=hodl';

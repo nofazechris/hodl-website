@@ -1,5 +1,5 @@
 /* Footer — markup only. Behaviour is attached by the engine through data-k / data-* hooks. */
-import { DISCORD_URL, INSTAGRAM_URL, TIKTOK_URL, X_URL } from '@/data/links';
+import { BUY_URL, DISCORD_URL, INSTAGRAM_URL, TIKTOK_URL, X_URL } from '@/data/links';
 
 export default function Footer() {
   return (
@@ -27,7 +27,8 @@ export default function Footer() {
             <div>
               <h4>Official</h4>
               <a href="https://hodluntildeath.myshopify.com/" target="_blank" rel="noopener">Merch Store ↗</a>
-              <a href="https://clashpad.fun/coin.html?c=hodl" target="_blank" rel="noopener">Project / Buy ↗</a>
+              <a href={BUY_URL} target="_blank" rel="noopener">Buy HODL ↗</a>
+              <a href="https://clashpad.fun/coin.html?c=hodl" target="_blank" rel="noopener">Project page ↗</a>
               <a href={X_URL} target="_blank" rel="noopener">X ↗</a>
               <a href={INSTAGRAM_URL} target="_blank" rel="noopener">Instagram ↗</a>
               <a href={TIKTOK_URL} target="_blank" rel="noopener">TikTok ↗</a>

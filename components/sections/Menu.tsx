@@ -1,5 +1,5 @@
 /* Menu — markup only. Behaviour is attached by the engine through data-k / data-* hooks. */
-import { DISCORD_URL, INSTAGRAM_URL, REINVEST_URL, TIKTOK_URL, X_URL } from '@/data/links';
+import { BUY_URL, DISCORD_URL, INSTAGRAM_URL, REINVEST_URL, TIKTOK_URL, X_URL } from '@/data/links';
 
 export default function Menu() {
   return (
@@ -52,7 +52,7 @@ export default function Menu() {
           </li>
         </ul>
         <div className="menu-ext">
-          <a className="chip chip-or" href="https://clashpad.fun/coin.html?c=hodl" target="_blank" rel="noopener">BUY HODL ↗</a>
+          <a className="chip chip-or" href={BUY_URL} target="_blank" rel="noopener">BUY HODL ↗</a>
           <a className="chip" href={REINVEST_URL} target="_blank" rel="noopener">REINVEST ↗</a>
           <a className="chip" href="https://hodluntildeath.myshopify.com/" target="_blank" rel="noopener">STORE ↗</a>
           <a className="chip" href={X_URL} target="_blank" rel="noopener">X ↗</a>
