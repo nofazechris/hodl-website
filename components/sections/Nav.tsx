@@ -1,5 +1,5 @@
 /* Nav — markup only. Behaviour is attached by the engine through data-k / data-* hooks. */
-import { BUY_URL, GAME_URL } from '@/data/links';
+import { ANDROID_URL, BUY_URL, GAME_URL } from '@/data/links';
 
 export default function Nav() {
   return (
@@ -24,9 +24,16 @@ export default function Nav() {
             </svg>
             <span data-k="soundlbl" className="hide-sm">SOUND OFF</span>
           </button>
-          <a href={GAME_URL} target="_blank" rel="noopener" className="chip chip-solid" data-burst="">
-            <span className="hide-sm">Download the game</span>
-            <span className="show-sm">Game</span>
+          <a href={GAME_URL} target="_blank" rel="noopener" className="chip chip-solid hide-sm" data-burst="">
+            Download the game ↓
+          </a>
+          <a href={ANDROID_URL} target="_blank" rel="noopener" className="chip chip-phone" data-burst="" aria-label="Download HODL for Android phones">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              <rect x="6" y="2" width="12" height="20" rx="3" />
+              <path d="M11 18h2" />
+            </svg>
+            <span className="phone-lbl">Android</span>
+            <span className="phone-lbl-xs">App</span>
             ↓
           </a>
           <a href={BUY_URL} target="_blank" rel="noopener" className="chip chip-or hide-sm" data-burst="">BUY HODL</a>

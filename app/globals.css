@@ -65,6 +65,12 @@
   .chip-solid{background:var(--or);border-color:var(--or);color:#0a0a0b;box-shadow:0 0 24px -6px rgba(255,106,31,.7);}
   .chip-solid:hover{background:#ff8a45;border-color:#ff8a45;color:#0a0a0b;}
   .show-sm{display:none;}
+  .chip-phone{border-color:var(--ink);color:var(--ink);} .chip-phone svg{flex:none;}
+  .phone-lbl-xs{display:none;}
+  @media (max-width:1180px){.nav .sell,.nav .logo small,.nav [data-k="soundlbl"]{display:none;}}
+  @media (max-width:900px){.nav .menulbl{display:none;} .nav .menubtn{gap:0;}}
+  @media (max-width:760px){.chip-phone{background:var(--or);border-color:var(--or);color:#0a0a0b;box-shadow:0 0 24px -6px rgba(255,106,31,.7);} .chip-phone:hover{color:#0a0a0b;}}
+  @media (max-width:359px){.phone-lbl{display:none;} .phone-lbl-xs{display:inline;} .chip-phone{gap:6px;}}
   .snd-ico{flex:none;} [aria-pressed="true"] .snd-x,[aria-pressed="false"] .snd-w{display:none;}
   .sell{position:relative;border-style:dashed;color:var(--muted);transition:transform .35s cubic-bezier(.2,1.4,.4,1),color .25s,border-color .25s;}
   .sell s{text-decoration-thickness:2px;text-decoration-color:var(--or);}

@@ -1,4 +1,6 @@
 export const GAME_URL = 'https://hodluntildeath.itch.io/hodl';
+/** Android build; itch.io lists it on the same page as the Windows downloads. */
+export const ANDROID_URL = GAME_URL;
 
 export const X_URL = 'https://x.com/HODLUNTILDEATH';
 export const INSTAGRAM_URL = 'https://www.instagram.com/hodluntildeath/';
